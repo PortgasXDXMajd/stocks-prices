@@ -1,6 +1,6 @@
 # Morning Picks: how did the picks do?
 
-_Generated 2026-12-08T03:45:39Z. Paper experiment only: nothing is ever traded._
+_Generated 2026-12-09T00:56:41Z. Paper experiment only: nothing is ever traded._
 
 ## Summary
 
@@ -35,6 +35,7 @@ Each cell is the change from the entry price to the official close 1, 5 and 20 U
 
 | Run | Kind | Started (UTC) | Picks | Rows updated | Tokens in / out | Searches | Summary | Issues |
 | --- | --- | --- | ---: | ---: | ---: | ---: | --- | --- |
+| 2026-12-09-prices | prices | 2026-12-09T00:56:40Z | — | 0 | — | — | 3/3 symbols, 80 bars; 0 pick(s) updated; scored_5 1 | — |
 | 2026-12-08-prices | prices | 2026-12-08T03:45:35Z | — | 0 | — | — | 3/3 symbols, 77 bars; 0 pick(s) updated; scored_5 1 | — |
 | 2026-12-05-prices | prices | 2026-12-05T01:43:10Z | — | 0 | — | — | 3/3 symbols, 72 bars; 0 pick(s) updated; scored_5 1 | — |
 | 2026-12-04-prices | prices | 2026-12-04T22:09:32Z | — | 0 | — | — | 3/3 symbols, 72 bars; 0 pick(s) updated; scored_5 1 | — |
@@ -49,4 +50,3 @@ Each cell is the change from the entry price to the official close 1, 5 and 20 U
 | 2026-11-21-prices | prices | 2026-11-21T00:45:58Z | — | 0 | — | — | 3/3 symbols, 40 bars; 0 pick(s) updated; scored_5 1 | — |
 | 2026-11-20-prices | prices | 2026-11-20T01:12:16Z | — | 0 | — | — | 3/3 symbols, 37 bars; 0 pick(s) updated; scored_5 1 | — |
 | 2026-11-19-prices | prices | 2026-11-19T01:05:07Z | — | 1 | — | — | 3/3 symbols, 34 bars; 1 pick(s) updated; scored_5 1 | — |
-| 2026-11-18-prices | prices | 2026-11-18T01:34:27Z | — | 1 | — | — | 3/3 symbols, 31 bars; 1 pick(s) updated; scored_1 1 | — |
