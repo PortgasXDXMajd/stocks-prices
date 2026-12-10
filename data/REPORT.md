@@ -1,6 +1,6 @@
 # Morning Picks: how did the picks do?
 
-_Generated 2026-12-09T00:56:41Z. Paper experiment only: nothing is ever traded._
+_Generated 2026-12-10T05:13:42Z. Paper experiment only: nothing is ever traded._
 
 ## Summary
 
@@ -10,7 +10,7 @@ Picks logged: **1**
 | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
 | +1 day | 1 | 1 of 1 (100%) | +1.76% | +2.31% | -0.55% | AAON +1.76% (11-10) | AAON +1.76% (11-10) |
 | +5 days | 1 | 1 of 1 (100%) | +4.93% | -2.65% | +7.58% | AAON +4.93% (11-10) | AAON +4.93% (11-10) |
-| +20 days | 0 | — | — | — | — | — | — |
+| +20 days | 1 | 1 of 1 (100%) | +19.92% | -3.13% | +23.05% | AAON +19.92% (11-10) | AAON +19.92% (11-10) |
 
 ## All picks (newest first)
 
@@ -18,7 +18,7 @@ Each cell is the change from the entry price to the official close 1, 5 and 20 U
 
 | Picked (Berlin) | Symbol | Type | Entry price | +1 day | +5 days | +20 days | Benchmark +1 / +5 / +20 | Status | Reason | Notes |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- | --- |
-| 2026-11-10 22:00 | **AAON** | stock | 75.01 | +1.76% (76.33) | +4.93% (78.71) | — | QQQ +2.31% / -2.65% / — | scored_5 | [Q3 rev +84% to record \$707M on BASX data-center cooling +218%; FY26 growth guide raised to 72-75% from 55-60%; William Blair sees \$100. Beat-and-raise drift setup.](https://finance.yahoo.com/news/aaon-soars-earnings-beat-raised-214529919.html) | — |
+| 2026-11-10 22:00 | **AAON** | stock | 75.01 | +1.76% (76.33) | +4.93% (78.71) | +19.92% (89.95) | QQQ +2.31% / -2.65% / -3.13% | scored_20 | [Q3 rev +84% to record \$707M on BASX data-center cooling +218%; FY26 growth guide raised to 72-75% from 55-60%; William Blair sees \$100. Beat-and-raise drift setup.](https://finance.yahoo.com/news/aaon-soars-earnings-beat-raised-214529919.html) | — |
 
 ## Rules, in short
 
@@ -35,6 +35,7 @@ Each cell is the change from the entry price to the official close 1, 5 and 20 U
 
 | Run | Kind | Started (UTC) | Picks | Rows updated | Tokens in / out | Searches | Summary | Issues |
 | --- | --- | --- | ---: | ---: | ---: | ---: | --- | --- |
+| 2026-12-10-prices | prices | 2026-12-10T05:13:40Z | — | 1 | — | — | 3/3 symbols, 83 bars; 1 pick(s) updated; scored_20 1 | — |
 | 2026-12-09-prices | prices | 2026-12-09T00:56:40Z | — | 0 | — | — | 3/3 symbols, 80 bars; 0 pick(s) updated; scored_5 1 | — |
 | 2026-12-08-prices | prices | 2026-12-08T03:45:35Z | — | 0 | — | — | 3/3 symbols, 77 bars; 0 pick(s) updated; scored_5 1 | — |
 | 2026-12-05-prices | prices | 2026-12-05T01:43:10Z | — | 0 | — | — | 3/3 symbols, 72 bars; 0 pick(s) updated; scored_5 1 | — |
@@ -49,4 +50,3 @@ Each cell is the change from the entry price to the official close 1, 5 and 20 U
 | 2026-11-24-prices | prices | 2026-11-24T01:52:17Z | — | 0 | — | — | 3/3 symbols, 45 bars; 0 pick(s) updated; scored_5 1 | — |
 | 2026-11-21-prices | prices | 2026-11-21T00:45:58Z | — | 0 | — | — | 3/3 symbols, 40 bars; 0 pick(s) updated; scored_5 1 | — |
 | 2026-11-20-prices | prices | 2026-11-20T01:12:16Z | — | 0 | — | — | 3/3 symbols, 37 bars; 0 pick(s) updated; scored_5 1 | — |
-| 2026-11-19-prices | prices | 2026-11-19T01:05:07Z | — | 1 | — | — | 3/3 symbols, 34 bars; 1 pick(s) updated; scored_5 1 | — |
